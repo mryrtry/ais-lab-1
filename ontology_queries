@@ -1,0 +1,35 @@
+# Пират имеющий дружбу
+Pirate and 'ally' some Pirate
+
+# Пират с минимум 1 скиллов  
+Pirate and 'has skill' min 1 Skill
+
+# Остров с опасностью
+Island and 'island danger' some Danger
+
+# Враги черной бороды
+'rival' value Blackbeard
+
+# Пират с навигацией на острове Тортуга
+Pirate and ('has skill' value navigation) and ('located at' value Tortuga)
+
+# Острова на которых есть сокровища
+Island and 'island has treasure' some TreasureType
+
+# Острова с опасностями
+Island and 'island danger' some Danger
+
+# Острова с сокровищами и опасностью
+Island and ('island has treasure' some TreasureType) and not ('island danger' some Danger)
+
+# Пираты с навыком фехтования
+Pirate and 'has skill' value swordsmanship
+
+# Пираты на Порто-Ройяле
+Pirate and 'located at' value Port_Royal
+
+# Кто владеет предметами
+Pirate and 'owns' some Item
+
+# Члены экипажа кораблей
+Pirate and 'crew member of' value 'The Black Pearl'

@@ -1,0 +1,619 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://example.org/pirates#"
+     xml:base="http://example.org/pirates"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#">
+    <owl:Ontology rdf:about="http://example.org/pirates"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/pirates#ally -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/pirates#ally">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://example.org/pirates#Pirate"/>
+        <rdfs:range rdf:resource="http://example.org/pirates#Pirate"/>
+        <rdfs:label>ally</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/pirates#crewMember -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/pirates#crewMember">
+        <rdfs:domain rdf:resource="http://example.org/pirates#Pirate"/>
+        <rdfs:range rdf:resource="http://example.org/pirates#Ship"/>
+        <rdfs:label>crew member of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/pirates#hasSkill -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/pirates#hasSkill">
+        <rdfs:domain rdf:resource="http://example.org/pirates#Pirate"/>
+        <rdfs:range rdf:resource="http://example.org/pirates#Skill"/>
+        <rdfs:label>has skill</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/pirates#islandDanger -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/pirates#islandDanger">
+        <rdfs:domain rdf:resource="http://example.org/pirates#Island"/>
+        <rdfs:range rdf:resource="http://example.org/pirates#Danger"/>
+        <rdfs:label>island danger</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/pirates#islandHasTreasure -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/pirates#islandHasTreasure">
+        <rdfs:domain rdf:resource="http://example.org/pirates#Island"/>
+        <rdfs:range rdf:resource="http://example.org/pirates#TreasureType"/>
+        <rdfs:label>island has treasure</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/pirates#locatedAt -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/pirates#locatedAt">
+        <rdfs:domain rdf:resource="http://example.org/pirates#Pirate"/>
+        <rdfs:range rdf:resource="http://example.org/pirates#Island"/>
+        <rdfs:label>located at</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/pirates#owns -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/pirates#owns">
+        <rdfs:domain rdf:resource="http://example.org/pirates#Pirate"/>
+        <rdfs:range rdf:resource="http://example.org/pirates#Item"/>
+        <rdfs:label>owns</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/pirates#rival -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/pirates#rival">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://example.org/pirates#Pirate"/>
+        <rdfs:range rdf:resource="http://example.org/pirates#Pirate"/>
+        <rdfs:label>rival</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/pirates#shipAnchoredAt -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/pirates#shipAnchoredAt">
+        <rdfs:domain rdf:resource="http://example.org/pirates#Ship"/>
+        <rdfs:range rdf:resource="http://example.org/pirates#Island"/>
+        <rdfs:label>ship anchored at</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.org/pirates#shipCaptain -->
+
+    <owl:ObjectProperty rdf:about="http://example.org/pirates#shipCaptain">
+        <rdfs:domain rdf:resource="http://example.org/pirates#Ship"/>
+        <rdfs:range rdf:resource="http://example.org/pirates#Pirate"/>
+        <rdfs:comment>Link from a ship to its captain. Subproperty of crewMember.</rdfs:comment>
+        <rdfs:label>ship captain</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/pirates#Danger -->
+
+    <owl:Class rdf:about="http://example.org/pirates#Danger"/>
+    
+
+
+    <!-- http://example.org/pirates#Island -->
+
+    <owl:Class rdf:about="http://example.org/pirates#Island"/>
+    
+
+
+    <!-- http://example.org/pirates#Item -->
+
+    <owl:Class rdf:about="http://example.org/pirates#Item"/>
+    
+
+
+    <!-- http://example.org/pirates#Pirate -->
+
+    <owl:Class rdf:about="http://example.org/pirates#Pirate"/>
+    
+
+
+    <!-- http://example.org/pirates#Ship -->
+
+    <owl:Class rdf:about="http://example.org/pirates#Ship"/>
+    
+
+
+    <!-- http://example.org/pirates#Skill -->
+
+    <owl:Class rdf:about="http://example.org/pirates#Skill"/>
+    
+
+
+    <!-- http://example.org/pirates#TreasureType -->
+
+    <owl:Class rdf:about="http://example.org/pirates#TreasureType"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://example.org/pirates#Anne_Bonny -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#Anne_Bonny">
+        <rdf:type rdf:resource="http://example.org/pirates#Pirate"/>
+        <ally rdf:resource="http://example.org/pirates#Calico_Jack"/>
+        <ally rdf:resource="http://example.org/pirates#Mary_Read"/>
+        <crewMember rdf:resource="http://example.org/pirates#The_Jolly_Mon"/>
+        <hasSkill rdf:resource="http://example.org/pirates#swordsmanship"/>
+        <locatedAt rdf:resource="http://example.org/pirates#Port_Royal"/>
+        <owns rdf:resource="http://example.org/pirates#flintlock_pistol"/>
+        <rdfs:label>Anne Bonny</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#Blackbeard -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#Blackbeard">
+        <rdf:type rdf:resource="http://example.org/pirates#Pirate"/>
+        <hasSkill rdf:resource="http://example.org/pirates#artillery"/>
+        <hasSkill rdf:resource="http://example.org/pirates#swordsmanship"/>
+        <locatedAt rdf:resource="http://example.org/pirates#Nassau"/>
+        <owns rdf:resource="http://example.org/pirates#cutlass"/>
+        <rival rdf:resource="http://example.org/pirates#Charles_Vane"/>
+        <rival rdf:resource="http://example.org/pirates#Hector_Barbossa"/>
+        <rival rdf:resource="http://example.org/pirates#Jack_Sparrow"/>
+        <rdfs:label>Blackbeard</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#Calico_Jack -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#Calico_Jack">
+        <rdf:type rdf:resource="http://example.org/pirates#Pirate"/>
+        <ally rdf:resource="http://example.org/pirates#Anne_Bonny"/>
+        <hasSkill rdf:resource="http://example.org/pirates#navigation"/>
+        <locatedAt rdf:resource="http://example.org/pirates#Port_Royal"/>
+        <rdfs:label>Calico Jack</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#Charles_Vane -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#Charles_Vane">
+        <rdf:type rdf:resource="http://example.org/pirates#Pirate"/>
+        <hasSkill rdf:resource="http://example.org/pirates#ship_repair"/>
+        <locatedAt rdf:resource="http://example.org/pirates#Devils_Anvil"/>
+        <owns rdf:resource="http://example.org/pirates#ship_repair_tools"/>
+        <rival rdf:resource="http://example.org/pirates#Blackbeard"/>
+        <rdfs:label>Charles Vane</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#Devils_Anvil -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#Devils_Anvil">
+        <rdf:type rdf:resource="http://example.org/pirates#Island"/>
+        <islandDanger rdf:resource="http://example.org/pirates#storm"/>
+        <islandHasTreasure rdf:resource="http://example.org/pirates#sunken_treasure"/>
+        <rdfs:label>Devil&apos;s Anvil</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#Hector_Barbossa -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#Hector_Barbossa">
+        <rdf:type rdf:resource="http://example.org/pirates#Pirate"/>
+        <ally rdf:resource="http://example.org/pirates#Jack_Sparrow"/>
+        <crewMember rdf:resource="http://example.org/pirates#The_Black_Pearl"/>
+        <hasSkill rdf:resource="http://example.org/pirates#treasure_hunting"/>
+        <locatedAt rdf:resource="http://example.org/pirates#Isla_de_Muerta"/>
+        <owns rdf:resource="http://example.org/pirates#treasure_map"/>
+        <rival rdf:resource="http://example.org/pirates#Blackbeard"/>
+        <rdfs:label>Hector Barbossa</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#Isla_de_Muerta -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#Isla_de_Muerta">
+        <rdf:type rdf:resource="http://example.org/pirates#Island"/>
+        <islandDanger rdf:resource="http://example.org/pirates#cursed"/>
+        <islandHasTreasure rdf:resource="http://example.org/pirates#gold_coins"/>
+        <rdfs:label>Isla de Muerta</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#Jack_Sparrow -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#Jack_Sparrow">
+        <rdf:type rdf:resource="http://example.org/pirates#Pirate"/>
+        <ally rdf:resource="http://example.org/pirates#Hector_Barbossa"/>
+        <hasSkill rdf:resource="http://example.org/pirates#charisma"/>
+        <hasSkill rdf:resource="http://example.org/pirates#navigation"/>
+        <locatedAt rdf:resource="http://example.org/pirates#Tortuga"/>
+        <owns rdf:resource="http://example.org/pirates#compass"/>
+        <rival rdf:resource="http://example.org/pirates#Blackbeard"/>
+        <rdfs:label>Jack Sparrow</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#Mary_Read -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#Mary_Read">
+        <rdf:type rdf:resource="http://example.org/pirates#Pirate"/>
+        <ally rdf:resource="http://example.org/pirates#Anne_Bonny"/>
+        <crewMember rdf:resource="http://example.org/pirates#The_Jolly_Mon"/>
+        <hasSkill rdf:resource="http://example.org/pirates#artillery"/>
+        <locatedAt rdf:resource="http://example.org/pirates#Port_Royal"/>
+        <owns rdf:resource="http://example.org/pirates#spyglass"/>
+        <rdfs:label>Mary Read</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#Nassau -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#Nassau">
+        <rdf:type rdf:resource="http://example.org/pirates#Island"/>
+        <islandDanger rdf:resource="http://example.org/pirates#royal_navy_patrol"/>
+        <islandHasTreasure rdf:resource="http://example.org/pirates#precious_gems"/>
+        <rdfs:label>Nassau</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#Port_Royal -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#Port_Royal">
+        <rdf:type rdf:resource="http://example.org/pirates#Island"/>
+        <islandHasTreasure rdf:resource="http://example.org/pirates#rare_spices"/>
+        <rdfs:label>Port Royal</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#Shipwreck_Cove -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#Shipwreck_Cove">
+        <rdf:type rdf:resource="http://example.org/pirates#Island"/>
+        <islandHasTreasure rdf:resource="http://example.org/pirates#ancient_artifact"/>
+        <rdfs:label>Shipwreck Cove</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#Stede_Bonnet -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#Stede_Bonnet">
+        <rdf:type rdf:resource="http://example.org/pirates#Pirate"/>
+        <crewMember rdf:resource="http://example.org/pirates#The_Sea_Serpent"/>
+        <hasSkill rdf:resource="http://example.org/pirates#medicine"/>
+        <locatedAt rdf:resource="http://example.org/pirates#Shipwreck_Cove"/>
+        <owns rdf:resource="http://example.org/pirates#medicine_kit"/>
+        <rdfs:label>Stede Bonnet</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#The_Black_Pearl -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#The_Black_Pearl">
+        <rdf:type rdf:resource="http://example.org/pirates#Ship"/>
+        <shipAnchoredAt rdf:resource="http://example.org/pirates#Tortuga"/>
+        <shipCaptain rdf:resource="http://example.org/pirates#Jack_Sparrow"/>
+        <rdfs:label>The Black Pearl</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#The_Jolly_Mon -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#The_Jolly_Mon">
+        <rdf:type rdf:resource="http://example.org/pirates#Ship"/>
+        <shipAnchoredAt rdf:resource="http://example.org/pirates#Port_Royal"/>
+        <shipCaptain rdf:resource="http://example.org/pirates#Calico_Jack"/>
+        <rdfs:label>The Jolly Mon</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#The_Queen_Annes_Revenge -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#The_Queen_Annes_Revenge">
+        <rdf:type rdf:resource="http://example.org/pirates#Ship"/>
+        <shipAnchoredAt rdf:resource="http://example.org/pirates#Nassau"/>
+        <shipCaptain rdf:resource="http://example.org/pirates#Blackbeard"/>
+        <rdfs:label>The Queen Anne&apos;s Revenge</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#The_Ranger -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#The_Ranger">
+        <rdf:type rdf:resource="http://example.org/pirates#Ship"/>
+        <shipAnchoredAt rdf:resource="http://example.org/pirates#Devils_Anvil"/>
+        <shipCaptain rdf:resource="http://example.org/pirates#Charles_Vane"/>
+        <rdfs:label>The Ranger</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#The_Sea_Serpent -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#The_Sea_Serpent">
+        <rdf:type rdf:resource="http://example.org/pirates#Ship"/>
+        <shipAnchoredAt rdf:resource="http://example.org/pirates#Shipwreck_Cove"/>
+        <shipCaptain rdf:resource="http://example.org/pirates#Stede_Bonnet"/>
+        <rdfs:label>The Sea Serpent</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#Tortuga -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#Tortuga">
+        <rdf:type rdf:resource="http://example.org/pirates#Island"/>
+        <rdfs:label>Tortuga</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#ancient_artifact -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#ancient_artifact">
+        <rdf:type rdf:resource="http://example.org/pirates#TreasureType"/>
+        <rdfs:label>ancient artifact</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#artillery -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#artillery">
+        <rdf:type rdf:resource="http://example.org/pirates#Skill"/>
+        <rdfs:label>artillery</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#charisma -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#charisma">
+        <rdf:type rdf:resource="http://example.org/pirates#Skill"/>
+        <rdfs:label>charisma</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#compass -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#compass">
+        <rdf:type rdf:resource="http://example.org/pirates#Item"/>
+        <rdfs:label>compass</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#cursed -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#cursed">
+        <rdf:type rdf:resource="http://example.org/pirates#Danger"/>
+        <rdfs:label>cursed</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#cutlass -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#cutlass">
+        <rdf:type rdf:resource="http://example.org/pirates#Item"/>
+        <rdfs:label>cutlass</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#flintlock_pistol -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#flintlock_pistol">
+        <rdf:type rdf:resource="http://example.org/pirates#Item"/>
+        <rdfs:label>flintlock pistol</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#gold_coins -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#gold_coins">
+        <rdf:type rdf:resource="http://example.org/pirates#TreasureType"/>
+        <rdfs:label>gold coins</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#medicine -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#medicine">
+        <rdf:type rdf:resource="http://example.org/pirates#Skill"/>
+        <rdfs:label>medicine</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#medicine_kit -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#medicine_kit">
+        <rdf:type rdf:resource="http://example.org/pirates#Item"/>
+        <rdfs:label>medicine kit</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#navigation -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#navigation">
+        <rdf:type rdf:resource="http://example.org/pirates#Skill"/>
+        <rdfs:label>navigation</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#precious_gems -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#precious_gems">
+        <rdf:type rdf:resource="http://example.org/pirates#TreasureType"/>
+        <rdfs:label>precious gems</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#rare_spices -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#rare_spices">
+        <rdf:type rdf:resource="http://example.org/pirates#TreasureType"/>
+        <rdfs:label>rare spices</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#royal_navy_patrol -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#royal_navy_patrol">
+        <rdf:type rdf:resource="http://example.org/pirates#Danger"/>
+        <rdfs:label>royal navy patrol</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#ship_repair -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#ship_repair">
+        <rdf:type rdf:resource="http://example.org/pirates#Skill"/>
+        <rdfs:label>ship repair</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#ship_repair_tools -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#ship_repair_tools">
+        <rdf:type rdf:resource="http://example.org/pirates#Item"/>
+        <rdfs:label>ship repair tools</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#spyglass -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#spyglass">
+        <rdf:type rdf:resource="http://example.org/pirates#Item"/>
+        <rdfs:label>spyglass</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#storm -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#storm">
+        <rdf:type rdf:resource="http://example.org/pirates#Danger"/>
+        <rdfs:label>storm</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#sunken_treasure -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#sunken_treasure">
+        <rdf:type rdf:resource="http://example.org/pirates#TreasureType"/>
+        <rdfs:label>sunken treasure</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#swordsmanship -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#swordsmanship">
+        <rdf:type rdf:resource="http://example.org/pirates#Skill"/>
+        <rdfs:label>swordsmanship</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#treasure_hunting -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#treasure_hunting">
+        <rdf:type rdf:resource="http://example.org/pirates#Skill"/>
+        <rdfs:label>treasure hunting</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://example.org/pirates#treasure_map -->
+
+    <owl:NamedIndividual rdf:about="http://example.org/pirates#treasure_map">
+        <rdf:type rdf:resource="http://example.org/pirates#Item"/>
+        <rdfs:label>treasure map</rdfs:label>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
